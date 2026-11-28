@@ -1,0 +1,68 @@
+SO-101 Vials-to-Rack evaluation — condensed process log
+=======================================================
+
+This is a condensed process record. Per-episode data is in results/episodes.csv.
+The raw terminal log (evals/vials_rack_left_baseline_terminal.log) and the
+Isaac Sim Kit log remain local and are not committed.
+
+Run window
+----------
+Started:  2026-11-28T11:58:01.090101Z (19:58:01 CST)
+Finished: 2026-11-28T12:22:30.752889Z (20:22:30 CST)
+Episodes: 100 completed, 44 successes (44.0%), 56 timeouts, 0 manual resets.
+
+Terminal events
+---------------
+[GRASP]  157
+[RELEASE] 135
+[RACK]   54
+  vial_1: 35
+  vial_2: 17
+  vial_3: 2
+
+The 54 [RACK] events include placements that were later not confirmed or that
+occurred in timeout episodes. The per-episode source of truth is
+results/episodes.csv (`placed_vials`, `status`, `success`).
+
+Result output
+-------------
+[INFO]: Saving evaluation results to:
+  /home/jishoukai/Projects/lerobot_so101_teleop-sim2real/eval_results/vials_rack_left_baseline_2
+
+The summary file reports:
+  Status: completed
+  Episodes completed: 100
+  Successes: 44
+  Success rate: 44/100 (44.0%)
+  Total duration: 1467.16 s
+  Mean duration: 14.67 s/episode
+  Mean env steps: 380.5/episode
+
+Shutdown
+--------
+Isaac Sim Kit log (kit_20261128_195744.log) ends with a normal shutdown:
+  12:22:31Z SimulationApp.close: Closing application
+  12:22:32Z SimulationApp.close: Stage closed
+  12:22:32Z Simulation App Shutting Down
+  12:22:32Z SimulationApp.close: shutting down app and releasing framework
+
+There is no Python traceback in the terminal or Kit log. The
+"Rollout (ep 101 ...)" progress bar in the raw terminal log is the old loop's
+one-extra-step artifact; no 101st episode was recorded. The loop was fixed after
+this run.
+
+Non-fatal startup warnings (recorded for context)
+-------------------------------------------------
+- Could not apply modify_mass_properties under /World/envs/env_0/Rack_Left.
+- No valid parent rigid body for the external-camera IMU sensor; IMU creation
+  skipped. This does not affect the RGB policy inputs.
+- Several USD/Fabric attribute type warnings during scene startup.
+- "previous crash" breakpad warning about an unrelated earlier dump; no crash
+  occurred in this run.
+
+Aborted pilot
+-------------
+An earlier pilot at 19:36:56Z recorded only 3 episodes (0/3, all timeouts) and
+ended at 19:37:55Z. It was an aborted setup attempt and is excluded from the
+headline result. Its result directory remains local at
+eval_results/vials_rack_left_baseline/.

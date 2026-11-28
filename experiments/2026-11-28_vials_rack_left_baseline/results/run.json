@@ -1,0 +1,2284 @@
+{
+  "schema_version": 1,
+  "run": {
+    "run_id": "vials_rack_left_baseline_2",
+    "run_dir": "/home/jishoukai/Projects/lerobot_so101_teleop-sim2real/eval_results/vials_rack_left_baseline_2",
+    "started_at": "2026-11-28T11:58:01.090101+00:00",
+    "finished_at": "2026-11-28T12:22:30.752889+00:00",
+    "status": "completed",
+    "command": "/home/jishoukai/miniconda3/envs/lerobot-isaac-lab/bin/lerobot_eval_client --task Lerobot-So101-Teleop-Vials-To-Rack-Left-Eval --rename_map '{\"external_D455\": \"front\", \"ego\": \"wrist\"}' --policy_host localhost --policy_port 5555 --action_horizon 16 --lang_instruction 'Pick up the vial and place it in the yellow rack' --num_episodes 100 --model_id Jishoukai/grootn17-finetune_sreetz-so101_teleop_vials_rack_left --run_name vials_rack_left_baseline --notes 'baseline sim-only checkpoint'",
+    "cwd": "/home/jishoukai/Projects/lerobot_so101_teleop-sim2real",
+    "hostname": "kai",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+    "git": {
+      "commit": null,
+      "branch": null,
+      "remote": null,
+      "dirty": null
+    },
+    "packages": {
+      "torch": "2.7.0+cu128",
+      "numpy": "1.26.4",
+      "lerobot": "0.4.3",
+      "isaaclab": "0.47.2",
+      "isaacsim": "5.1.0.0",
+      "rerun-sdk": "0.26.2",
+      "gr00t": null,
+      "flash-attn": "2.8.3.post2"
+    },
+    "gpu": [
+      {
+        "name": "NVIDIA GeForce RTX 5090",
+        "memory_total": "32607 MiB",
+        "driver": "580.178.04"
+      }
+    ],
+    "eval": {
+      "task": "Lerobot-So101-Teleop-Vials-To-Rack-Left-Eval",
+      "seed": 1984,
+      "num_episodes_requested": 100,
+      "policy_host": "localhost",
+      "policy_port": 5555,
+      "action_horizon": 16,
+      "lang_instruction": "Pick up the vial and place it in the yellow rack",
+      "rename_map": {
+        "external_D455": "front",
+        "ego": "wrist"
+      },
+      "warmup_steps": 10,
+      "success_termination": "vial_placed_on_rack_termination",
+      "min_lift_height": 0.1,
+      "rack_placement_prob": 0.0,
+      "episode_length_s": 7.5
+    },
+    "model_id": "Jishoukai/grootn17-finetune_sreetz-so101_teleop_vials_rack_left",
+    "notes": "baseline sim-only checkpoint",
+    "success_criteria": "vial_placed_on_rack_termination: vial vertical (|up_z| > 0.7), inside rack-local x/y 0-0.12 and z < 0.1, jaw-vial contact > 2 N within the last 20 steps, the vial was lifted above min_lift_height (0.10 m) while in contact at least once, not currently grasped, and confirmed for 25 consecutive steps. Eval configs disable reset rack pre-placement (rack_placement_prob=0.0), so push-only placements are not counted."
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 18.719080312999722,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:58:01.588433+00:00",
+      "ended_at": "2026-11-28T11:58:20.307531+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 1
+    },
+    {
+      "episode": 2,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.60423240199998,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:58:20.326106+00:00",
+      "ended_at": "2026-11-28T11:58:36.930350+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 2
+    },
+    {
+      "episode": 3,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.05475523700079,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:58:36.949129+00:00",
+      "ended_at": "2026-11-28T11:58:53.003898+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 3
+    },
+    {
+      "episode": 4,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.287281625000105,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:58:53.021999+00:00",
+      "ended_at": "2026-11-28T11:59:10.309300+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 4
+    },
+    {
+      "episode": 5,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.239382292998926,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:59:10.326988+00:00",
+      "ended_at": "2026-11-28T11:59:27.566383+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 5
+    },
+    {
+      "episode": 6,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 446,
+      "policy_steps": 436,
+      "duration_s": 17.485770011000568,
+      "sim_time_s": 7.433333333333334,
+      "started_at": "2026-11-28T11:59:27.584428+00:00",
+      "ended_at": "2026-11-28T11:59:45.070213+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 6
+    },
+    {
+      "episode": 7,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.046004000998437,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T11:59:45.088713+00:00",
+      "ended_at": "2026-11-28T12:00:02.134734+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 7
+    },
+    {
+      "episode": 8,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 397,
+      "policy_steps": 387,
+      "duration_s": 15.415654752001501,
+      "sim_time_s": 6.616666666666666,
+      "started_at": "2026-11-28T12:00:02.153078+00:00",
+      "ended_at": "2026-11-28T12:00:17.568746+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 8
+    },
+    {
+      "episode": 9,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 237,
+      "policy_steps": 227,
+      "duration_s": 9.759326788998806,
+      "sim_time_s": 3.9499999999999997,
+      "started_at": "2026-11-28T12:00:17.586186+00:00",
+      "ended_at": "2026-11-28T12:00:27.345527+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 9
+    },
+    {
+      "episode": 10,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.766071224999905,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:00:27.363100+00:00",
+      "ended_at": "2026-11-28T12:00:45.129186+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 10
+    },
+    {
+      "episode": 11,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.687898852998842,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:00:45.146900+00:00",
+      "ended_at": "2026-11-28T12:01:02.834814+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1",
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 11
+    },
+    {
+      "episode": 12,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 221,
+      "policy_steps": 211,
+      "duration_s": 8.405548685999747,
+      "sim_time_s": 3.683333333333333,
+      "started_at": "2026-11-28T12:01:02.853511+00:00",
+      "ended_at": "2026-11-28T12:01:11.259074+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 12
+    },
+    {
+      "episode": 13,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.48590056499961,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:01:11.277083+00:00",
+      "ended_at": "2026-11-28T12:01:27.762998+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 13
+    },
+    {
+      "episode": 14,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 350,
+      "policy_steps": 340,
+      "duration_s": 13.759976836001442,
+      "sim_time_s": 5.833333333333333,
+      "started_at": "2026-11-28T12:01:27.780687+00:00",
+      "ended_at": "2026-11-28T12:01:41.540678+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 14
+    },
+    {
+      "episode": 15,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 286,
+      "policy_steps": 276,
+      "duration_s": 11.182148420000885,
+      "sim_time_s": 4.766666666666667,
+      "started_at": "2026-11-28T12:01:41.558650+00:00",
+      "ended_at": "2026-11-28T12:01:52.740814+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 15
+    },
+    {
+      "episode": 16,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.71504467900013,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:01:52.760164+00:00",
+      "ended_at": "2026-11-28T12:02:09.475223+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 16
+    },
+    {
+      "episode": 17,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.72043041300094,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:02:09.493447+00:00",
+      "ended_at": "2026-11-28T12:02:27.213893+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 17
+    },
+    {
+      "episode": 18,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.404423930998746,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:02:27.232495+00:00",
+      "ended_at": "2026-11-28T12:02:44.636934+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 18
+    },
+    {
+      "episode": 19,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.923439368998515,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:02:44.656039+00:00",
+      "ended_at": "2026-11-28T12:03:02.579500+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 19
+    },
+    {
+      "episode": 20,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.93048068400094,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:03:02.597851+00:00",
+      "ended_at": "2026-11-28T12:03:19.528348+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 20
+    },
+    {
+      "episode": 21,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 18.928988751998986,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:03:19.547805+00:00",
+      "ended_at": "2026-11-28T12:03:38.476810+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 21
+    },
+    {
+      "episode": 22,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.77251557499949,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:03:38.495631+00:00",
+      "ended_at": "2026-11-28T12:03:56.268162+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 22
+    },
+    {
+      "episode": 23,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.391638400000375,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:03:56.287211+00:00",
+      "ended_at": "2026-11-28T12:04:13.678864+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 23
+    },
+    {
+      "episode": 24,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 406,
+      "policy_steps": 396,
+      "duration_s": 16.40482140599852,
+      "sim_time_s": 6.766666666666667,
+      "started_at": "2026-11-28T12:04:13.698040+00:00",
+      "ended_at": "2026-11-28T12:04:30.102883+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 24
+    },
+    {
+      "episode": 25,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.508316158000525,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:04:30.121132+00:00",
+      "ended_at": "2026-11-28T12:04:46.629461+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 25
+    },
+    {
+      "episode": 26,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.064216311000564,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:04:46.648312+00:00",
+      "ended_at": "2026-11-28T12:05:03.712545+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 26
+    },
+    {
+      "episode": 27,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 230,
+      "policy_steps": 220,
+      "duration_s": 8.961098863999723,
+      "sim_time_s": 3.8333333333333335,
+      "started_at": "2026-11-28T12:05:03.731237+00:00",
+      "ended_at": "2026-11-28T12:05:12.692349+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 27
+    },
+    {
+      "episode": 28,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 283,
+      "policy_steps": 273,
+      "duration_s": 10.932268272999863,
+      "sim_time_s": 4.716666666666667,
+      "started_at": "2026-11-28T12:05:12.711017+00:00",
+      "ended_at": "2026-11-28T12:05:23.643300+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 28
+    },
+    {
+      "episode": 29,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.884236617999704,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:05:23.662991+00:00",
+      "ended_at": "2026-11-28T12:05:41.547243+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 29
+    },
+    {
+      "episode": 30,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.769688864000273,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:05:41.565870+00:00",
+      "ended_at": "2026-11-28T12:05:59.335575+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 30
+    },
+    {
+      "episode": 31,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 346,
+      "policy_steps": 336,
+      "duration_s": 13.536307031999968,
+      "sim_time_s": 5.766666666666667,
+      "started_at": "2026-11-28T12:05:59.354715+00:00",
+      "ended_at": "2026-11-28T12:06:12.891038+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 31
+    },
+    {
+      "episode": 32,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 15.88026720400012,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:06:12.910572+00:00",
+      "ended_at": "2026-11-28T12:06:28.790855+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 32
+    },
+    {
+      "episode": 33,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.202267507000215,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:06:28.809955+00:00",
+      "ended_at": "2026-11-28T12:06:46.012237+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 33
+    },
+    {
+      "episode": 34,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.169233054999495,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:06:46.030682+00:00",
+      "ended_at": "2026-11-28T12:07:03.199930+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 34
+    },
+    {
+      "episode": 35,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 238,
+      "policy_steps": 228,
+      "duration_s": 9.408622660999754,
+      "sim_time_s": 3.966666666666667,
+      "started_at": "2026-11-28T12:07:03.218028+00:00",
+      "ended_at": "2026-11-28T12:07:12.626665+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 35
+    },
+    {
+      "episode": 36,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.536283386998548,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:07:12.645374+00:00",
+      "ended_at": "2026-11-28T12:07:30.181673+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 36
+    },
+    {
+      "episode": 37,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 233,
+      "policy_steps": 223,
+      "duration_s": 9.185912274000657,
+      "sim_time_s": 3.8833333333333333,
+      "started_at": "2026-11-28T12:07:30.201048+00:00",
+      "ended_at": "2026-11-28T12:07:39.386975+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 37
+    },
+    {
+      "episode": 38,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 236,
+      "policy_steps": 226,
+      "duration_s": 9.054720903999623,
+      "sim_time_s": 3.933333333333333,
+      "started_at": "2026-11-28T12:07:39.406085+00:00",
+      "ended_at": "2026-11-28T12:07:48.460822+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 38
+    },
+    {
+      "episode": 39,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.965312332000394,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:07:48.478886+00:00",
+      "ended_at": "2026-11-28T12:08:05.444211+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 39
+    },
+    {
+      "episode": 40,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.798252051999953,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:08:05.462606+00:00",
+      "ended_at": "2026-11-28T12:08:23.260873+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 40
+    },
+    {
+      "episode": 41,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 212,
+      "policy_steps": 202,
+      "duration_s": 8.267652873999396,
+      "sim_time_s": 3.533333333333333,
+      "started_at": "2026-11-28T12:08:23.281843+00:00",
+      "ended_at": "2026-11-28T12:08:31.549513+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 41
+    },
+    {
+      "episode": 42,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 411,
+      "policy_steps": 401,
+      "duration_s": 16.184262830998705,
+      "sim_time_s": 6.85,
+      "started_at": "2026-11-28T12:08:31.569098+00:00",
+      "ended_at": "2026-11-28T12:08:47.753373+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 42
+    },
+    {
+      "episode": 43,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.84845523199874,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:08:47.772202+00:00",
+      "ended_at": "2026-11-28T12:09:04.620671+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 43
+    },
+    {
+      "episode": 44,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 400,
+      "policy_steps": 390,
+      "duration_s": 15.703793186999974,
+      "sim_time_s": 6.666666666666667,
+      "started_at": "2026-11-28T12:09:04.639754+00:00",
+      "ended_at": "2026-11-28T12:09:20.343561+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 44
+    },
+    {
+      "episode": 45,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.399645557999975,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:09:20.362951+00:00",
+      "ended_at": "2026-11-28T12:09:36.762612+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 45
+    },
+    {
+      "episode": 46,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 15.679241657999228,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:09:36.781402+00:00",
+      "ended_at": "2026-11-28T12:09:52.460660+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 46
+    },
+    {
+      "episode": 47,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.409058002000165,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:09:52.481468+00:00",
+      "ended_at": "2026-11-28T12:10:09.890543+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 47
+    },
+    {
+      "episode": 48,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 277,
+      "policy_steps": 267,
+      "duration_s": 10.688794517000133,
+      "sim_time_s": 4.616666666666666,
+      "started_at": "2026-11-28T12:10:09.908734+00:00",
+      "ended_at": "2026-11-28T12:10:20.597546+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 48
+    },
+    {
+      "episode": 49,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 255,
+      "policy_steps": 245,
+      "duration_s": 9.764882438999848,
+      "sim_time_s": 4.25,
+      "started_at": "2026-11-28T12:10:20.618665+00:00",
+      "ended_at": "2026-11-28T12:10:30.383564+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 49
+    },
+    {
+      "episode": 50,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 285,
+      "policy_steps": 275,
+      "duration_s": 10.985952413999257,
+      "sim_time_s": 4.75,
+      "started_at": "2026-11-28T12:10:30.403229+00:00",
+      "ended_at": "2026-11-28T12:10:41.389195+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 50
+    },
+    {
+      "episode": 51,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.235078419000274,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:10:41.408899+00:00",
+      "ended_at": "2026-11-28T12:10:58.643992+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 51
+    },
+    {
+      "episode": 52,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 239,
+      "policy_steps": 229,
+      "duration_s": 9.076558950999242,
+      "sim_time_s": 3.9833333333333334,
+      "started_at": "2026-11-28T12:10:58.663093+00:00",
+      "ended_at": "2026-11-28T12:11:07.739665+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 52
+    },
+    {
+      "episode": 53,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 18.17671148699992,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:11:07.761892+00:00",
+      "ended_at": "2026-11-28T12:11:25.938621+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_3"
+      ],
+      "note": null,
+      "rollout": 53
+    },
+    {
+      "episode": 54,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 269,
+      "policy_steps": 259,
+      "duration_s": 10.248615268999856,
+      "sim_time_s": 4.483333333333333,
+      "started_at": "2026-11-28T12:11:25.957323+00:00",
+      "ended_at": "2026-11-28T12:11:36.205951+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 54
+    },
+    {
+      "episode": 55,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.700672799999666,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:11:36.225435+00:00",
+      "ended_at": "2026-11-28T12:11:53.926123+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 55
+    },
+    {
+      "episode": 56,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 299,
+      "policy_steps": 289,
+      "duration_s": 11.484616510000706,
+      "sim_time_s": 4.983333333333333,
+      "started_at": "2026-11-28T12:11:53.949104+00:00",
+      "ended_at": "2026-11-28T12:12:05.433737+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 56
+    },
+    {
+      "episode": 57,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 223,
+      "policy_steps": 213,
+      "duration_s": 8.767241692001335,
+      "sim_time_s": 3.716666666666667,
+      "started_at": "2026-11-28T12:12:05.453077+00:00",
+      "ended_at": "2026-11-28T12:12:14.220333+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 57
+    },
+    {
+      "episode": 58,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.534155998999267,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:12:14.239573+00:00",
+      "ended_at": "2026-11-28T12:12:30.773742+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 58
+    },
+    {
+      "episode": 59,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.553683017998992,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:12:30.792775+00:00",
+      "ended_at": "2026-11-28T12:12:47.346474+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 59
+    },
+    {
+      "episode": 60,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.421075077998466,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:12:47.365758+00:00",
+      "ended_at": "2026-11-28T12:13:04.786848+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 60
+    },
+    {
+      "episode": 61,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.735756756999763,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:13:04.808053+00:00",
+      "ended_at": "2026-11-28T12:13:21.543825+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 61
+    },
+    {
+      "episode": 62,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 277,
+      "policy_steps": 267,
+      "duration_s": 11.300656064999202,
+      "sim_time_s": 4.616666666666666,
+      "started_at": "2026-11-28T12:13:21.564383+00:00",
+      "ended_at": "2026-11-28T12:13:32.865054+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 62
+    },
+    {
+      "episode": 63,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 334,
+      "policy_steps": 324,
+      "duration_s": 13.035626824999781,
+      "sim_time_s": 5.566666666666666,
+      "started_at": "2026-11-28T12:13:32.884298+00:00",
+      "ended_at": "2026-11-28T12:13:45.919939+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 63
+    },
+    {
+      "episode": 64,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 246,
+      "policy_steps": 236,
+      "duration_s": 9.684426161999,
+      "sim_time_s": 4.1,
+      "started_at": "2026-11-28T12:13:45.939874+00:00",
+      "ended_at": "2026-11-28T12:13:55.624315+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 64
+    },
+    {
+      "episode": 65,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 254,
+      "policy_steps": 244,
+      "duration_s": 9.696158335000291,
+      "sim_time_s": 4.233333333333333,
+      "started_at": "2026-11-28T12:13:55.643578+00:00",
+      "ended_at": "2026-11-28T12:14:05.339750+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 65
+    },
+    {
+      "episode": 66,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.453814720998707,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:14:05.359029+00:00",
+      "ended_at": "2026-11-28T12:14:21.812858+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 66
+    },
+    {
+      "episode": 67,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 344,
+      "policy_steps": 334,
+      "duration_s": 13.806434207001075,
+      "sim_time_s": 5.733333333333333,
+      "started_at": "2026-11-28T12:14:21.832288+00:00",
+      "ended_at": "2026-11-28T12:14:35.638737+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 67
+    },
+    {
+      "episode": 68,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 303,
+      "policy_steps": 293,
+      "duration_s": 11.633636180000394,
+      "sim_time_s": 5.05,
+      "started_at": "2026-11-28T12:14:35.658530+00:00",
+      "ended_at": "2026-11-28T12:14:47.292180+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 68
+    },
+    {
+      "episode": 69,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.706702314999347,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:14:47.312504+00:00",
+      "ended_at": "2026-11-28T12:15:05.019221+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 69
+    },
+    {
+      "episode": 70,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.27984357599962,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:15:05.039240+00:00",
+      "ended_at": "2026-11-28T12:15:22.319097+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 70
+    },
+    {
+      "episode": 71,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 283,
+      "policy_steps": 273,
+      "duration_s": 10.98768898599883,
+      "sim_time_s": 4.716666666666667,
+      "started_at": "2026-11-28T12:15:22.339128+00:00",
+      "ended_at": "2026-11-28T12:15:33.326832+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_3"
+      ],
+      "note": null,
+      "rollout": 71
+    },
+    {
+      "episode": 72,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.271039749999545,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:15:33.346201+00:00",
+      "ended_at": "2026-11-28T12:15:49.617255+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 72
+    },
+    {
+      "episode": 73,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 251,
+      "policy_steps": 241,
+      "duration_s": 9.958405482000671,
+      "sim_time_s": 4.183333333333334,
+      "started_at": "2026-11-28T12:15:49.637161+00:00",
+      "ended_at": "2026-11-28T12:15:59.595580+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 73
+    },
+    {
+      "episode": 74,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.368188602999,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:15:59.616079+00:00",
+      "ended_at": "2026-11-28T12:16:15.984282+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 74
+    },
+    {
+      "episode": 75,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 15.73932783499913,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:16:16.004030+00:00",
+      "ended_at": "2026-11-28T12:16:31.743374+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 75
+    },
+    {
+      "episode": 76,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 348,
+      "policy_steps": 338,
+      "duration_s": 13.402444478000689,
+      "sim_time_s": 5.8,
+      "started_at": "2026-11-28T12:16:31.764104+00:00",
+      "ended_at": "2026-11-28T12:16:45.166565+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 76
+    },
+    {
+      "episode": 77,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.56278406599995,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:16:45.186210+00:00",
+      "ended_at": "2026-11-28T12:17:02.749009+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 77
+    },
+    {
+      "episode": 78,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.18047067000043,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:17:02.769032+00:00",
+      "ended_at": "2026-11-28T12:17:19.949517+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 78
+    },
+    {
+      "episode": 79,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.442160822000005,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:17:19.969551+00:00",
+      "ended_at": "2026-11-28T12:17:36.411725+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 79
+    },
+    {
+      "episode": 80,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 230,
+      "policy_steps": 220,
+      "duration_s": 9.312522107000405,
+      "sim_time_s": 3.8333333333333335,
+      "started_at": "2026-11-28T12:17:36.434047+00:00",
+      "ended_at": "2026-11-28T12:17:45.746582+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 80
+    },
+    {
+      "episode": 81,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 315,
+      "policy_steps": 305,
+      "duration_s": 12.307442693998382,
+      "sim_time_s": 5.25,
+      "started_at": "2026-11-28T12:17:45.766937+00:00",
+      "ended_at": "2026-11-28T12:17:58.074394+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 81
+    },
+    {
+      "episode": 82,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 411,
+      "policy_steps": 401,
+      "duration_s": 16.741465178,
+      "sim_time_s": 6.85,
+      "started_at": "2026-11-28T12:17:58.094093+00:00",
+      "ended_at": "2026-11-28T12:18:14.835574+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 82
+    },
+    {
+      "episode": 83,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.160293290999107,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:18:14.856016+00:00",
+      "ended_at": "2026-11-28T12:18:32.016324+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 83
+    },
+    {
+      "episode": 84,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 220,
+      "policy_steps": 210,
+      "duration_s": 8.448882901000616,
+      "sim_time_s": 3.6666666666666665,
+      "started_at": "2026-11-28T12:18:32.037434+00:00",
+      "ended_at": "2026-11-28T12:18:40.486334+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 84
+    },
+    {
+      "episode": 85,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.78395659999842,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:18:40.507668+00:00",
+      "ended_at": "2026-11-28T12:18:58.291638+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 85
+    },
+    {
+      "episode": 86,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.61807950199909,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:18:58.311892+00:00",
+      "ended_at": "2026-11-28T12:19:15.929988+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 86
+    },
+    {
+      "episode": 87,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.810203928000192,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:19:15.950965+00:00",
+      "ended_at": "2026-11-28T12:19:33.761183+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 87
+    },
+    {
+      "episode": 88,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 18.43395054100074,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:19:33.783088+00:00",
+      "ended_at": "2026-11-28T12:19:52.217053+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 88
+    },
+    {
+      "episode": 89,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.88429159900079,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:19:52.237133+00:00",
+      "ended_at": "2026-11-28T12:20:10.121439+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 89
+    },
+    {
+      "episode": 90,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 284,
+      "policy_steps": 274,
+      "duration_s": 11.112999580000178,
+      "sim_time_s": 4.733333333333333,
+      "started_at": "2026-11-28T12:20:10.145023+00:00",
+      "ended_at": "2026-11-28T12:20:21.258037+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 90
+    },
+    {
+      "episode": 91,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 223,
+      "policy_steps": 213,
+      "duration_s": 8.83151251900017,
+      "sim_time_s": 3.716666666666667,
+      "started_at": "2026-11-28T12:20:21.283320+00:00",
+      "ended_at": "2026-11-28T12:20:30.114851+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 91
+    },
+    {
+      "episode": 92,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 235,
+      "policy_steps": 225,
+      "duration_s": 9.084301270000651,
+      "sim_time_s": 3.9166666666666665,
+      "started_at": "2026-11-28T12:20:30.136695+00:00",
+      "ended_at": "2026-11-28T12:20:39.221013+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 92
+    },
+    {
+      "episode": 93,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 236,
+      "policy_steps": 226,
+      "duration_s": 9.275600296999983,
+      "sim_time_s": 3.933333333333333,
+      "started_at": "2026-11-28T12:20:39.244872+00:00",
+      "ended_at": "2026-11-28T12:20:48.520489+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 93
+    },
+    {
+      "episode": 94,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 256,
+      "policy_steps": 246,
+      "duration_s": 9.784108881000066,
+      "sim_time_s": 4.266666666666667,
+      "started_at": "2026-11-28T12:20:48.540511+00:00",
+      "ended_at": "2026-11-28T12:20:58.324634+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 94
+    },
+    {
+      "episode": 95,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 367,
+      "policy_steps": 357,
+      "duration_s": 14.42833829799929,
+      "sim_time_s": 6.116666666666666,
+      "started_at": "2026-11-28T12:20:58.344696+00:00",
+      "ended_at": "2026-11-28T12:21:12.773049+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 95
+    },
+    {
+      "episode": 96,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 293,
+      "policy_steps": 283,
+      "duration_s": 11.21855783799947,
+      "sim_time_s": 4.883333333333333,
+      "started_at": "2026-11-28T12:21:12.793488+00:00",
+      "ended_at": "2026-11-28T12:21:24.012058+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_1"
+      ],
+      "note": null,
+      "rollout": 96
+    },
+    {
+      "episode": 97,
+      "status": "success",
+      "success": true,
+      "counted": true,
+      "terminated": true,
+      "truncated": false,
+      "env_steps": 359,
+      "policy_steps": 349,
+      "duration_s": 14.046250332999989,
+      "sim_time_s": 5.983333333333333,
+      "started_at": "2026-11-28T12:21:24.034941+00:00",
+      "ended_at": "2026-11-28T12:21:38.081211+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 97
+    },
+    {
+      "episode": 98,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.734389067998563,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:21:38.102247+00:00",
+      "ended_at": "2026-11-28T12:21:55.836649+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 98
+    },
+    {
+      "episode": 99,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 17.938100803999987,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:21:55.860015+00:00",
+      "ended_at": "2026-11-28T12:22:13.798132+00:00",
+      "subtask": {
+        "vial_grasped": 1.0,
+        "vial_placed": 1.0
+      },
+      "placed_vials": [
+        "vial_2"
+      ],
+      "note": null,
+      "rollout": 99
+    },
+    {
+      "episode": 100,
+      "status": "timeout",
+      "success": false,
+      "counted": true,
+      "terminated": false,
+      "truncated": true,
+      "env_steps": 450,
+      "policy_steps": 440,
+      "duration_s": 16.876384696999594,
+      "sim_time_s": 7.5,
+      "started_at": "2026-11-28T12:22:13.817622+00:00",
+      "ended_at": "2026-11-28T12:22:30.694020+00:00",
+      "subtask": {
+        "vial_grasped": 0.0,
+        "vial_placed": 0.0
+      },
+      "placed_vials": [],
+      "note": null,
+      "rollout": 100
+    }
+  ],
+  "summary": {
+    "status": "completed",
+    "started_at": "2026-11-28T11:58:01.090101+00:00",
+    "finished_at": "2026-11-28T12:22:30.752889+00:00",
+    "episodes_requested": 100,
+    "episodes_completed": 100,
+    "episodes_recorded": 100,
+    "manual_resets": 0,
+    "successes": 44,
+    "success_rate": 0.44,
+    "success_rate_pct": 44.0,
+    "total_duration_s": 1467.1551644089795,
+    "mean_duration_s": 14.671551644089796,
+    "total_env_steps": 38048,
+    "mean_env_steps": 380.48
+  }
+}

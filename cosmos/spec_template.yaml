@@ -1,0 +1,36 @@
+name: "{{ name }}_{{ episode }}"
+
+prompt: >-
+  {%- if name == "ego" %}
+  A close-up, first-person view from the perspective of a robotic arm's
+  orange claw-like end effector. The gripper prongs are partially visible
+  at the bottom edge of the frame, positioned over a {{ mat_color }} mat.
+  On the left side of the {{ mat_color }} mat is a bright blue rectangular tray.
+  To the right, two white opaque plastic centrifuge tubes with blue caps filled with
+  a white substance are lying down.
+  The background is a plain white wall with {{ lighting_mode }}.
+  {%- elif name == "external_D455" %}
+  A high-angle photograph of a workbench setup featuring an orange,
+  3D-printed articulated robotic arm with exposed red, white, and black wires
+  and multiple black servos. The arm's end effector, which has a small camera
+  module attached, is positioned over a {{ mat_color }} rectangular mat. On the mat lie
+  two large plastic opaque centrifuge tubes with blue caps filled with
+  a white substance. In the bottom foreground, there is
+  a shallow light blue rectangular plastic tray. The entire setup is on a white
+  surface against a stark white background with {{ lighting_mode }}.
+  {%- endif %}
+
+video_path: "./{{ name }}/{{ name }}_rgb_{{ episode }}.mp4"
+guidance: 3
+seed: 1948
+
+depth:
+  control_path: "./{{ name }}/{{ name }}_depth_{{ episode }}.mp4"
+  control_weight: 0.5
+
+edge:
+  control_weight: 0.8
+
+seg:
+  control_path: "./{{ name }}/{{ name }}_instance_id_segmentation_{{ episode }}.mp4"
+  control_weight: 0.3

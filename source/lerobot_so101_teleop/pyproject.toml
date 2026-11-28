@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "wheel", "toml"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_so101_teleop"
+version = "0.1.0"
+description = "Lerobot SO-101 Teleop Isaac Lab environment"
+authors = [
+    { name="Lior Ben Horin", email="liorbenhorin@gmail.com" }
+]
+requires-python = ">=3.11"
+
+[project.scripts]
+list_envs = "lerobot_so101_teleop.scripts.list_envs:main"
+zero_agent = "lerobot_so101_teleop.scripts.zero_agent:main"
+random_agent = "lerobot_so101_teleop.scripts.random_agent:main"
+teleop_agent = "lerobot_so101_teleop.scripts.teleop_agent:main"
+lerobot_agent = "lerobot_so101_teleop.scripts.lerobot_agent:main"
+lerobot_eval = "lerobot_so101_teleop.scripts.lerobot_eval:main"
+lerobot_eval_client = "lerobot_so101_teleop.scripts.lerobot_eval_client:main"
+lerobot_utils = "lerobot_so101_teleop.scripts.lerobot_utils:main"
+lerobot_replay = "lerobot_so101_teleop.scripts.lerobot_replay:main"
+config_robustness_eval = "lerobot_so101_teleop.scripts.robustness_eval.config_robustness_eval:main"
+analyze_robustness_results = "lerobot_so101_teleop.scripts.robustness_eval.analyze_robustness_results:main"
+visualize_robustness_results = "lerobot_so101_teleop.scripts.robustness_eval.visualize_results:main"

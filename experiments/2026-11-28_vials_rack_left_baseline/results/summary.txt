@@ -1,0 +1,27 @@
+SO-101 evaluation run
+=====================
+Run ID:              vials_rack_left_baseline_2
+Task:                Lerobot-So101-Teleop-Vials-To-Rack-Left-Eval
+Model:               Jishoukai/grootn17-finetune_sreetz-so101_teleop_vials_rack_left
+Policy server:       localhost:5555
+Started (UTC):       2026-11-28T11:58:01.090101+00:00
+Finished (UTC):      2026-11-28T12:22:30.752889+00:00
+Status:              completed
+
+Episodes requested:  100
+Episodes completed:  100
+Episodes recorded:   100
+Manual resets:       0
+Successes:           44
+Success rate:        44/100 (44.0%)
+Total duration:      1467.16 s
+Mean duration:       14.67 s/episode
+Total env steps:     38048
+Mean env steps:      380.5/episode
+
+Files:               run.json, episodes.csv
+
+Notes: baseline sim-only checkpoint
+
+Success criteria:
+vial_placed_on_rack_termination: vial vertical (|up_z| > 0.7), inside rack-local x/y 0-0.12 and z < 0.1, jaw-vial contact > 2 N within the last 20 steps, the vial was lifted above min_lift_height (0.10 m) while in contact at least once, not currently grasped, and confirmed for 25 consecutive steps. Eval configs disable reset rack pre-placement (rack_placement_prob=0.0), so push-only placements are not counted.

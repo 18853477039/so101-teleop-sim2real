@@ -1,0 +1,15 @@
+{
+  "model_id_recorded_in_run_json": "Jishoukai/grootn17-finetune_sreetz-so101_teleop_vials_rack_left",
+  "metadata_correction": "The Hugging Face repo above was a partial, incorrectly trained upload and was deleted on 2026-11-28. The evaluated policy was served from a local checkpoint, not from that Hub repo.",
+  "actual_local_checkpoint": "~/Projects/Isaac-GR00T/ephemeral/so101_teleop_vials_rack_left_fixed",
+  "checkpoint_step": 10000,
+  "architecture": "Gr00tN1d7",
+  "backbone": "nvidia/Cosmos-Reason2-2B",
+  "model_dtype": "bfloat16",
+  "training_dataset": "sreetz-nv/so101_teleop_vials_rack_left",
+  "training_max_steps": 10000,
+  "final_training_loss": 0.0198,
+  "served_by": "Isaac-GR00T/gr00t/eval/run_gr00t_server.py",
+  "served_on": "localhost:5555",
+  "note": "The 69 GB checkpoint is not included in this repository."
+}

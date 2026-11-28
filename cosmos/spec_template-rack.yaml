@@ -1,0 +1,39 @@
+name: "{{ name }}_{{ episode }}_{{ repeat }}"
+
+prompt: >-
+  {%- if name == "ego" %}
+  A close-up, first-person view from the perspective of a robotic arm's
+  {{ robot_color }} claw-like end effector. The {{ robot_color }} gripper prongs are partially visible
+  at the bottom edge of the frame, positioned over a {{ mat_color }} mat.
+  On the left side of the {{ mat_color }} mat is a yellow rectangular vials rack.
+  To the right, two white opaque plastic centrifuge tubes with blue caps filled with
+  a white substance are lying down.
+  The background is a plain {{ bg_color }} wall with {{ lighting_mode }}.
+  {%- elif name == "external_D455" %}
+  A high-angle photograph of a workbench setup featuring an {{ robot_color }},
+  3D-printed articulated robotic arm with exposed red, white, and black wires
+  and multiple black servos. The arm's end effector, which has a small camera
+  module attached, is positioned over a {{ mat_color }} rectangular mat. On the mat lie
+  two large plastic opaque centrifuge tubes with blue caps filled with
+  a white substance. In the bottom foreground, there is
+  a yellow rectangular plastic vials rack. The entire setup is on a {{ bg_color }}
+  surface against a stark {{ bg_color }} background with {{ lighting_mode }}.
+  {%- endif %}
+
+video_path: "./{{ name }}/{{ name }}_rgb_{{ episode }}.mp4"
+guidance: 4
+seed: {{ seed }}
+
+depth:
+  control_path: "./{{ name }}/{{ name }}_depth_{{ episode }}.mp4"
+  control_weight: 0.3
+
+edge:
+  control_weight: 1.0
+
+seg:
+  control_path: "./{{ name }}/{{ name }}_instance_id_segmentation_{{ episode }}.mp4"
+  control_weight: 0.3
+
+vis:
+  control_weight: 0.1

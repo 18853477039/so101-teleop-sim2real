@@ -1,0 +1,33 @@
+SO-101 Vials-to-Rack baseline evaluation commands
+=================================================
+
+Terminal 1: GR00T policy server
+-------------------------------
+cd ~/Projects/Isaac-GR00T
+python gr00t/eval/run_gr00t_server.py \
+  --model-path ephemeral/so101_teleop_vials_rack_left_fixed \
+  --device cuda:0
+
+Terminal 2: Isaac Sim evaluation client
+---------------------------------------
+cd ~/Projects/lerobot_so101_teleop-sim2real
+LD_PRELOAD=$CONDA_PREFIX/lib/libstdc++.so.6 \
+lerobot_eval_client \
+  --task Lerobot-So101-Teleop-Vials-To-Rack-Left-Eval \
+  --rename_map '{"external_D455": "front", "ego": "wrist"}' \
+  --policy_host localhost --policy_port 5555 \
+  --action_horizon 16 \
+  --lang_instruction "Pick up the vial and place it in the yellow rack" \
+  --num_episodes 100 \
+  --model_id Jishoukai/grootn17-finetune_sreetz-so101_teleop_vials_rack_left \
+  --run_name vials_rack_left_baseline \
+  --notes "baseline sim-only checkpoint" \
+  2>&1 | tee evals/vials_rack_left_baseline_terminal.log
+
+Metadata note
+-------------
+The --model_id value above is what was recorded in run.json, but it points at a
+partially uploaded, incorrectly trained Hugging Face repo that was deleted after
+the experiment. The policy actually served in this run was the local checkpoint
+~/Projects/Isaac-GR00T/ephemeral/so101_teleop_vials_rack_left_fixed (step 10000).
+See model_metadata.json and README.md for the correction.
