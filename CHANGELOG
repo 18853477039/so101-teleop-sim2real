@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 2026-11-29 /1
+
+### Changed
+- Restructured the README as a project homepage: results, contributions and repository layout first.
+- Moved the original GTC26 workshop documentation to `docs/upstream.md`.
+- Installation steps now clone this repository.
+
 ## 2026-11-28 /1
 
 ### Added
